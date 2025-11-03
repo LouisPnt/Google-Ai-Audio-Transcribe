@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Audio Transcriber",
+  "description": "An application to transcribe audio files with speaker diarization using the Gemini API. The app identifies two speakers and labels them 'Interlocuteur 1' and 'Interlocuteur 2'.",
+  "requestFramePermissions": []
+}
